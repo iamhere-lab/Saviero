@@ -76,6 +76,7 @@
     .hero-copy{padding:20px 6vw 60px}
     .hero-meta{gap:24px;flex-wrap:wrap}
   }
+  @media(max-width:760px){.hero-logo{width:120px}}
 
   /* ---------- Highlights ribbon ---------- */
   .ribbon{background:var(--copper);color:var(--cream)}
@@ -84,7 +85,7 @@
   .ribbon div:last-child{border-right:0}
   .ribbon small{display:block;font-size:13px;letter-spacing:.14em;text-transform:uppercase;opacity:.8}
   .ribbon b{font-family:var(--serif);font-weight:500;font-size:22px}
-  @media(max-width:760px){.ribbon .wrap{grid-template-columns:1fr 1fr}.ribbon div:nth-child(2){border-right:0}.ribbon div{border-bottom:1px solid rgba(251,248,244,.22)}}
+  @media(max-width:760px){.ribbon .wrap{grid-template-columns:1fr 1fr}.ribbon div:nth-child(2){border-right:0}.ribbon div{border-bottom:1px solid rgba(251,248,244,.22)}.ribbon .dot{display:none}.ribbon .floors{display:block}}
 
   section{padding:110px 0}
   .head{max-width:640px;margin-bottom:56px}
@@ -101,7 +102,7 @@
   .checks{list-style:none;margin:28px 0 36px;display:grid;gap:12px}
   .checks li{display:flex;gap:14px;align-items:center;font-size:17px}
   .checks li::before{content:"";width:22px;height:1px;background:var(--copper)}
-  @media(max-width:900px){.about .wrap{grid-template-columns:1fr;gap:50px}}
+  @media(max-width:900px){.about .wrap{grid-template-columns:1fr;gap:50px}.checks li::before{flex:0 0 22px}}
 
   /* ---------- Amenities ---------- */
   .amenities{background:var(--ink);color:var(--cream)}
@@ -260,7 +261,7 @@
     <div><small>Configuration</small><b>3 BHK Luxury Homes</b></div>
     <div><small>Address</small><b>Horamavu, East Bangalore</b></div>
     <div><small>Carpet to Super</small><b>1,870 – 1,900 sq.ft.</b></div>
-    <div><small>Scale</small><b>96 Residences · G + 11</b></div>
+    <div><small>Scale</small><b>96 Residences <span class="dot">· </span><span class="floors">G + 11</span></b></div>
   </div>
 </div>
 
